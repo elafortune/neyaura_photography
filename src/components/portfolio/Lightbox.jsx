@@ -61,7 +61,7 @@ export default function Lightbox({ images, index, categoryLabel = 'photo', onClo
       {/* Close */}
       <button
         onClick={onClose}
-        className="absolute top-4 right-4 text-cream/70 hover:text-cream transition-colors z-10 p-2 touch-manipulation"
+        className="absolute top-4 right-4 text-cream/70 hover:text-cream transition-colors z-20 p-2 touch-manipulation"
         aria-label="Fermer"
       >
         <X size={28} />
@@ -70,7 +70,7 @@ export default function Lightbox({ images, index, categoryLabel = 'photo', onClo
       {/* Prev — hidden on mobile (swipe instead) */}
       <button
         onClick={prev}
-        className="absolute left-2 md:left-4 top-1/2 -translate-y-1/2 text-cream/70 hover:text-cream transition-colors z-10 p-3 hidden sm:block touch-manipulation"
+        className="absolute left-2 md:left-4 top-1/2 -translate-y-1/2 text-cream/70 hover:text-cream transition-colors z-20 p-3 hidden sm:block touch-manipulation"
         aria-label="Précédent"
       >
         <ChevronLeft size={36} />
@@ -90,7 +90,7 @@ export default function Lightbox({ images, index, categoryLabel = 'photo', onClo
       {/* Next — hidden on mobile (swipe instead) */}
       <button
         onClick={next}
-        className="absolute right-2 md:right-4 top-1/2 -translate-y-1/2 text-cream/70 hover:text-cream transition-colors z-10 p-3 hidden sm:block touch-manipulation"
+        className="absolute right-2 md:right-4 top-1/2 -translate-y-1/2 text-cream/70 hover:text-cream transition-colors z-20 p-3 hidden sm:block touch-manipulation"
         aria-label="Suivant"
       >
         <ChevronRight size={36} />
