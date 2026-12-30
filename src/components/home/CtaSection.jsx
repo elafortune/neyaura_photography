@@ -38,7 +38,7 @@ export default function CtaSection() {
           href="https://www.instagram.com/neyaura_photography?igsh=cnU1Y2VsdTY4ZTUw&utm_source=qr"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-block mt-10 font-sans text-[11px] tracking-[0.3em] uppercase px-10 py-4 border border-cream/30 text-cream/75 transition-all duration-300 hover:border-blush hover:text-blush hover:tracking-[0.35em]"
+          className="inline-flex items-center justify-center min-h-[52px] mt-10 px-10 py-3 font-sans text-sm font-medium tracking-wide bg-blush text-espresso transition-colors duration-300 hover:bg-cream"
         >
           Me contacter
         </a>
