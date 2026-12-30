@@ -76,6 +76,10 @@
     animation: letterReveal 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
   }
 
+  @media (prefers-reduced-motion: reduce) {
+    .hero-letter { animation: none; opacity: 1; }
+  }
+
   /* Category fade-in on key change */
   @keyframes categoryFadeIn {
     from { opacity: 0; transform: translateY(10px); }

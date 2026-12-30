@@ -41,13 +41,13 @@ export default function Navbar() {
         {/* Logo */}
         <Link
           to="/"
-          className="font-serif text-xl md:text-2xl tracking-[0.3em] text-charcoal hover:text-blush transition-colors"
+          className="font-serif text-lg lg:text-xl xl:text-2xl tracking-[0.1em] md:tracking-[0.04em] lg:tracking-[0.16em] xl:tracking-[0.3em] whitespace-nowrap text-charcoal hover:text-blush transition-colors"
         >
           NEYAURA PHOTOGRAPHY
         </Link>
 
         {/* Desktop nav */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-5 lg:gap-8 whitespace-nowrap">
           <Link to="/" className={linkClass('/')}>
             Accueil
           </Link>
@@ -64,7 +64,7 @@ export default function Navbar() {
             FAQ
           </Link>
 
-          <div className="flex items-center gap-4 ml-4 pl-4 border-l border-sand">
+          <div className="flex items-center gap-4 lg:ml-4 pl-4 border-l border-sand">
             <a
               href={socialLinks.instagram}
               target="_blank"

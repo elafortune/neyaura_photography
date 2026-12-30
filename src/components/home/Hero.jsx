@@ -1,111 +1,61 @@
-import { ChevronDown } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { socialLinks } from '../../data/portfolioData';
 
 const TITLE = 'NEYAURA';
-const SUBTITLE = 'Photography';
-const TAGLINE = "Capturer l'instant, sublimer l'émotion";
-
-// Délai après la fin des animations de lettres (~2.4s)
-const CTA_DELAY = '2.5s';
+const PHOTO = '/photo_neyaura_webp/niva/photo_accueil';
+const BUTTON = 'inline-flex items-center justify-center min-h-[48px] flex-1 md:flex-none px-3 md:px-7 py-3 font-sans text-sm font-medium tracking-wide text-center transition-colors duration-300';
 
 export default function Hero() {
   return (
-    <section className="relative h-screen flex flex-col items-center justify-center overflow-hidden">
-      {/* Background image — fetchpriority=high car c'est le LCP */}
-      <img
-        src="/photo_neyaura_webp/niva/photo_accueil.webp"
-        alt=""
-        aria-hidden="true"
-        fetchpriority="high"
-        decoding="async"
-        className="absolute inset-0 w-full h-full object-cover"
-      />
-      {/* Light overlay so text stays readable */}
-      <div className="absolute inset-0 bg-cream/70" />
+    <section className="flex flex-col md:grid md:grid-cols-[48%_52%] min-h-[100svh] pt-16 md:pt-20 bg-gradient-to-br from-cream via-ivory to-sand">
+      {/* Photo nette, sans voile : le texte vit à côté, jamais dessus */}
+      <div className="relative h-[46svh] md:h-auto md:order-last">
+        <img
+          src={`${PHOTO}-1600w.webp`}
+          srcSet={`${PHOTO}-800w.webp 800w, ${PHOTO}-1600w.webp 1600w`}
+          sizes="(min-width: 768px) 52vw, 100vw"
+          alt="Neyaura, appareil photo en main, dans un jardin fleuri"
+          fetchpriority="high"
+          decoding="async"
+          className="absolute inset-0 w-full h-full object-cover object-[50%_36%] md:object-[22%_36%] lg:object-[50%_36%]"
+        />
+      </div>
 
-      {/* Content */}
-      <div className="relative text-center">
-        <h1 className="font-serif text-6xl sm:text-7xl md:text-8xl lg:text-9xl font-light tracking-[0.3em] text-espresso">
-          {TITLE.split('').map((letter, i) => (
-            <span
-              key={i}
-              className="hero-letter"
-              style={{ animationDelay: `${0.05 + i * 0.08}s` }}
-            >
-              {letter}
-            </span>
-          ))}
+      {/* Bord gauche aligné sur le logo de la barre de navigation */}
+      <div className="flex-1 flex flex-col justify-start md:justify-center px-6 py-7 md:py-16 xl:pl-[calc((100vw-80rem)/2+1.5rem)]">
+        <h1 className="font-serif text-espresso">
+          <span className="block whitespace-nowrap font-normal leading-none tracking-[0.12em] text-[13vw] md:text-[clamp(2.5rem,6vw,5.5rem)]" aria-hidden="true">
+            {TITLE.split('').map((letter, i) => (
+              <span key={i} className="hero-letter" style={{ animationDelay: `${i * 0.06}s` }}>
+                {letter}
+              </span>
+            ))}
+          </span>
+          <span className="sr-only">Neyaura </span>
+          <span className="block mt-3 text-2xl md:text-3xl tracking-[0.12em] text-charcoal">Photography</span>
         </h1>
 
-        <p className="mt-2 font-sans text-sm md:text-base tracking-[0.5em] uppercase text-espresso/70">
-          {SUBTITLE.split('').map((letter, i) => (
-            <span
-              key={i}
-              className="hero-letter"
-              style={{ animationDelay: `${0.05 + TITLE.length * 0.08 + 0.15 + i * 0.05}s` }}
-            >
-              {letter}
-            </span>
-          ))}
+        <p className="mt-4 md:mt-8 font-serif italic text-2xl md:text-[1.75rem] leading-snug text-charcoal">
+          Capturer l&apos;instant, sublimer l&apos;émotion
+        </p>
+        <p className="mt-3 md:mt-4 font-sans text-base leading-relaxed text-espresso/80 max-w-[36ch]">
+          Mariage, mode, portrait et événements, en région parisienne et partout en France.
         </p>
 
-        <p className="mt-6 font-serif text-lg md:text-xl italic text-espresso/60 font-light">
-          {TAGLINE.split('').map((char, i) => (
-            <span
-              key={i}
-              className="hero-letter"
-              style={{
-                animationDelay: `${
-                  0.05 + TITLE.length * 0.08 + 0.15 + SUBTITLE.length * 0.05 + 0.2 + i * 0.025
-                }s`,
-              }}
-            >
-              {char === ' ' ? '\u00A0' : char}
-            </span>
-          ))}
-        </p>
-
-        {/* Séparateur décoratif */}
-        <div
-          className="mt-10 flex items-center justify-center gap-4 opacity-0 animate-fade-in"
-          style={{ animationDelay: CTA_DELAY, animationFillMode: 'forwards' }}
-        >
-          <span className="w-10 h-px bg-espresso/25" />
-          <span className="font-sans text-[9px] tracking-[0.45em] uppercase text-espresso/35">
-            Neyaura Photography
-          </span>
-          <span className="w-10 h-px bg-espresso/25" />
-        </div>
-
-        {/* Boutons CTA */}
-        <div
-          className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-5 opacity-0 animate-fade-in"
-          style={{ animationDelay: CTA_DELAY, animationFillMode: 'forwards' }}
-        >
-          <Link
-            to="/portfolio"
-            className="font-sans text-[11px] tracking-[0.25em] uppercase px-9 py-3.5 bg-blush text-white transition-all duration-300 hover:bg-blush/85 hover:tracking-[0.3em]"
-          >
+        <div className="mt-6 md:mt-10 flex flex-row md:flex-col lg:flex-row gap-3">
+          <Link to="/portfolio" className={`${BUTTON} bg-blush text-espresso hover:bg-espresso hover:text-cream`}>
             Voir le portfolio
           </Link>
           <a
-            href="https://www.instagram.com/neyaura_photography?igsh=cnU1Y2VsdTY4ZTUw&utm_source=qr"
+            href={socialLinks.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-sans text-[11px] tracking-[0.25em] uppercase px-9 py-3.5 border border-espresso/35 text-espresso/80 transition-all duration-300 hover:border-blush hover:text-blush hover:tracking-[0.3em]"
+            className={`${BUTTON} border border-espresso/50 text-espresso hover:border-espresso hover:bg-espresso hover:text-cream`}
           >
             Me contacter
           </a>
         </div>
       </div>
-
-      <a
-        href="#about"
-        className="absolute bottom-10 animate-bounce text-warm-gray hover:text-blush transition-colors"
-        aria-label="Défiler vers le bas"
-      >
-        <ChevronDown size={28} />
-      </a>
     </section>
   );
 }
