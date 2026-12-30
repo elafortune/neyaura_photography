@@ -34,12 +34,12 @@ export default function PortfolioPreview() {
               />
 
               {/* Permanent gradient + title */}
-              <div className="absolute inset-0 bg-gradient-to-t from-espresso/80 via-espresso/10 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/15 to-transparent transition-opacity duration-500 group-hover:opacity-70" />
               <div className="absolute inset-0 flex flex-col justify-end px-6 py-6">
                 <span className="block font-serif text-2xl md:text-3xl tracking-[0.2em] text-cream">
                   {cat.label}
                 </span>
-                <span className="block font-sans text-xs tracking-[0.2em] uppercase text-cream/70 mt-1 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <span className="block font-sans text-sm text-cream mt-1 underline underline-offset-4 decoration-cream/40 group-hover:decoration-cream transition-colors duration-300">
                   Voir la galerie
                 </span>
               </div>
