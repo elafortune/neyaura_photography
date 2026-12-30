@@ -67,7 +67,7 @@ function FAQItem({ question, answer }) {
         className="w-full flex items-center justify-between py-5 text-left gap-4"
         aria-expanded={open}
       >
-        <span className="font-sans text-sm md:text-base tracking-wide text-espresso">
+        <span className="font-sans text-base md:text-[1.0625rem] font-medium text-espresso">
           {question}
         </span>
         <ChevronDown
@@ -77,7 +77,7 @@ function FAQItem({ question, answer }) {
       </button>
       <div className={`faq-body ${open ? 'open' : ''}`}>
         <div>
-          <p className="font-sans text-sm leading-relaxed text-espresso/70 pb-5 pr-8">
+          <p className="font-sans text-base leading-relaxed text-espresso/90 pb-5 pr-8">
             {answer}
           </p>
         </div>
@@ -112,7 +112,7 @@ export default function HomeFAQ() {
         </div>
 
         <div ref={refCTA} className="reveal text-center mt-16">
-          <p className="font-serif text-lg italic text-taupe mb-6">
+          <p className="font-serif text-xl italic text-charcoal mb-6">
             Vous avez d&apos;autres questions ?
           </p>
           <Link

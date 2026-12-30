@@ -11,7 +11,7 @@ export default function SectionHeading({ title, subtitle, light = false }) {
       {subtitle && (
         <p
           className={`mt-3 font-sans text-sm md:text-base tracking-widest uppercase ${
-            light ? 'text-warm-gray' : 'text-taupe'
+            light ? 'text-warm-gray' : 'text-charcoal/85'
           }`}
         >
           {subtitle}

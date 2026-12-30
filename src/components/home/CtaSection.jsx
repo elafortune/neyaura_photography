@@ -18,7 +18,7 @@ export default function CtaSection() {
         {/* Ornement */}
         <div className="flex items-center justify-center gap-4 mb-8">
           <span className="w-12 h-px bg-cream/20" />
-          <span className="font-sans text-[9px] tracking-[0.5em] uppercase text-cream/30">
+          <span className="font-sans text-xs tracking-[0.25em] uppercase text-cream/80">
             Parlons de votre projet
           </span>
           <span className="w-12 h-px bg-cream/20" />
@@ -27,10 +27,10 @@ export default function CtaSection() {
         <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-light tracking-[0.1em] text-cream leading-snug">
           Votre histoire mérite
           <br />
-          <span className="italic text-blush/80">d'être immortalisée</span>
+          <span className="italic text-blush">d'être immortalisée</span>
         </h2>
 
-        <p className="mt-5 font-sans text-sm tracking-wide text-cream/45 leading-relaxed">
+        <p className="mt-5 font-sans text-base text-cream/80 leading-relaxed">
           Chaque séance est unique — réservons un moment pour en parler.
         </p>
 

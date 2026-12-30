@@ -24,17 +24,17 @@ export default function About() {
 
           {/* Text */}
           <div className="space-y-5">
-            <p className="font-sans text-sm md:text-base leading-relaxed text-espresso/80">
+            <p className="font-sans text-base md:text-[1.0625rem] leading-relaxed text-espresso">
               Passionnée par l&apos;image depuis toujours, je capture les moments qui comptent
               avec sensibilité et authenticité. Chaque séance est une rencontre, chaque
               photo une histoire unique.
             </p>
-            <p className="font-sans text-sm md:text-base leading-relaxed text-espresso/80">
+            <p className="font-sans text-base md:text-[1.0625rem] leading-relaxed text-espresso">
               Spécialisée en mariage, mode et portrait professionnel, je m&apos;adapte à
               votre univers pour créer des images qui vous ressemblent. Mon approche mêle
               lumière naturelle, compositions épurées et une touche d&apos;émotion.
             </p>
-            <p className="font-sans text-sm md:text-base leading-relaxed text-espresso/80">
+            <p className="font-sans text-base md:text-[1.0625rem] leading-relaxed text-espresso">
               Basée en région parisienne, je me déplace partout en France et à
               l&apos;international pour vos projets.
             </p>
