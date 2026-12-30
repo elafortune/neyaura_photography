@@ -19,15 +19,16 @@ export default function About() {
                 className="absolute inset-0 w-full h-full object-cover"
               />
             </div>
-            <div className="absolute -bottom-4 -right-4 w-24 h-24 border border-blush/30" />
           </div>
 
           {/* Text */}
           <div className="space-y-5">
-            <p className="font-sans text-base md:text-[1.0625rem] leading-relaxed text-espresso">
+            <p className="font-serif text-2xl md:text-3xl lg:text-4xl leading-snug text-charcoal pb-2">
               Passionnée par l&apos;image depuis toujours, je capture les moments qui comptent
-              avec sensibilité et authenticité. Chaque séance est une rencontre, chaque
-              photo une histoire unique.
+              avec sensibilité et authenticité.
+            </p>
+            <p className="font-sans text-base md:text-[1.0625rem] leading-relaxed text-espresso">
+              Chaque séance est une rencontre, chaque photo une histoire unique.
             </p>
             <p className="font-sans text-base md:text-[1.0625rem] leading-relaxed text-espresso">
               Spécialisée en mariage, mode et portrait professionnel, je m&apos;adapte à
@@ -38,8 +39,8 @@ export default function About() {
               Basée en région parisienne, je me déplace partout en France et à
               l&apos;international pour vos projets.
             </p>
-            <p className="font-serif text-2xl italic text-blush mt-6">
-              — Neyaura
+            <p className="font-serif text-4xl md:text-5xl italic text-blush-dark pt-4">
+              Neyaura
             </p>
           </div>
         </div>
