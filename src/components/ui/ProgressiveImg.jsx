@@ -8,7 +8,10 @@ function buildSrcSet(src) {
 
 export default function ProgressiveImg({ src, alt = '', className = '', style, onClick }) {
   const [status, setStatus] = useState('loading') // 'loading' | 'loaded' | 'error'
+  // Les petites photos n'ont pas toutes les tailles : en cas d'échec, on charge l'original
+  const [useOriginal, setUseOriginal] = useState(false)
   const imgRef = useRef(null)
+  const srcSet = useOriginal ? null : buildSrcSet(src)
 
   useEffect(() => {
     setStatus('loading')
@@ -20,14 +23,14 @@ export default function ProgressiveImg({ src, alt = '', className = '', style, o
       return
     }
     const onLoad  = () => setStatus('loaded')
-    const onError = () => setStatus('error')
+    const onError = () => (useOriginal ? setStatus('error') : setUseOriginal(true))
     img.addEventListener('load', onLoad)
     img.addEventListener('error', onError)
     return () => {
       img.removeEventListener('load', onLoad)
       img.removeEventListener('error', onError)
     }
-  }, [src])
+  }, [src, useOriginal])
 
   return (
     <div className="relative overflow-hidden bg-sand">
@@ -41,8 +44,8 @@ export default function ProgressiveImg({ src, alt = '', className = '', style, o
       <img
         ref={imgRef}
         src={src}
-        srcSet={buildSrcSet(src) || undefined}
-        sizes={buildSrcSet(src) ? '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw' : undefined}
+        srcSet={srcSet || undefined}
+        sizes={srcSet ? '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw' : undefined}
         alt={alt}
         loading="lazy"
         decoding="async"

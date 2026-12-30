@@ -110,7 +110,7 @@ export const categories = [
           '/photo_neyaura_webp/mariage/marie-mariee/IMG_2570.webp',
           '/photo_neyaura_webp/mariage/marie-mariee/IMG_3093.webp',
           '/photo_neyaura_webp/mariage/marie-mariee/IMG_3083.webp',
-          '/photo_neyaura_webp/mariage/marie-mariee/IMG_3084.webp',
+          '/photo_neyaura_webp/mariage/ceremonie/IMG_3084.webp',
           '/photo_neyaura_webp/mariage/marie-mariee/IMG_3088.webp',
           '/photo_neyaura_webp/mariage/marie-mariee/IMG_3089.webp',
           '/photo_neyaura_webp/mariage/marie-mariee/IMG_3090.webp',
