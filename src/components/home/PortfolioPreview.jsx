@@ -4,6 +4,9 @@ import SectionHeading from '../ui/SectionHeading';
 import Button from '../ui/Button';
 import { categories } from '../../data/portfolioData';
 
+// Versions légères générées par `npm run optimize-images`
+const coverSrc = (cover, width) => cover.replace('.webp', `-${width}w.webp`);
+
 export default function PortfolioPreview() {
   const ref = useScrollReveal();
   const gridRef = useScrollReveal(0.1);
@@ -22,7 +25,9 @@ export default function PortfolioPreview() {
             >
               {/* Image */}
               <img
-                src={cat.cover}
+                src={coverSrc(cat.cover, 800)}
+                srcSet={`${coverSrc(cat.cover, 400)} 400w, ${coverSrc(cat.cover, 800)} 800w`}
+                sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                 alt={cat.label}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 loading="lazy"

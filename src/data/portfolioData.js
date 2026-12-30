@@ -7,7 +7,7 @@ export const categories = [
   {
     id: 'mariage',
     label: 'Mariage',
-    cover: '/photo_neyaura_webp/mariage/ceremonie/DSC_0014.webp',
+    cover: '/photo_neyaura_webp/mariage/marie-mariee/DSC_0988.webp',
     subcategories: [
       {
         id: 'pre-wedding',
