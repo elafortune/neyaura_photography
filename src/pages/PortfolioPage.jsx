@@ -61,12 +61,12 @@ export default function PortfolioPage() {
   return (
     <>
       {/* Mini Hero */}
-      <section className="h-[40vh] flex items-center justify-center bg-cream pt-16 md:pt-20">
+      <section className="h-[27vh] md:h-[40vh] flex items-center justify-center bg-cream pt-16 md:pt-20">
         <div className="text-center animate-fade-in">
           <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-light tracking-[0.2em] text-charcoal">
             Portfolio
           </h1>
-          <p className="mt-3 font-sans text-xs md:text-sm tracking-[0.3em] uppercase text-taupe">
+          <p className="mt-3 font-sans text-xs md:text-sm tracking-[0.3em] uppercase text-charcoal/80">
             {heroLabel}
           </p>
         </div>
@@ -79,7 +79,7 @@ export default function PortfolioPage() {
         <div className="max-w-6xl mx-auto px-4 md:px-6 pt-6">
           <button
             onClick={handleBackToSubs}
-            className="flex items-center gap-2 font-sans text-xs tracking-[0.2em] uppercase text-taupe hover:text-blush transition-colors"
+            className="flex items-center gap-2 font-sans text-xs tracking-[0.2em] uppercase text-charcoal/80 hover:text-blush transition-colors"
           >
             <ChevronLeft size={16} />
             {current.label}

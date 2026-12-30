@@ -11,7 +11,7 @@ export default function Footer() {
             NEYAURA
           </span>
 
-          <div className="flex items-center gap-6">
+          <div className="flex items-center gap-1 [&>a]:p-3">
             <a
               href={socialLinks.instagram}
               target="_blank"

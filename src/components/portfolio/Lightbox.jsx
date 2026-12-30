@@ -97,8 +97,8 @@ export default function Lightbox({ images, index, categoryLabel = 'photo', onClo
       </button>
 
       {/* Mobile swipe hint — shown briefly */}
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 sm:hidden font-sans text-xs text-cream/40 tracking-widest select-none">
-        ← swipe →
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 sm:hidden font-sans text-xs text-cream/70 tracking-widest select-none">
+        ← glissez →
       </div>
     </div>
   )

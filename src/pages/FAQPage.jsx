@@ -96,12 +96,12 @@ export default function FAQPage() {
   return (
     <>
       {/* Mini hero */}
-      <section className="h-[40vh] flex items-center justify-center bg-cream pt-16 md:pt-20">
+      <section className="h-[27vh] md:h-[40vh] flex items-center justify-center bg-cream pt-16 md:pt-20">
         <div className="text-center animate-fade-in">
           <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-light tracking-[0.2em] text-charcoal">
             FAQ
           </h1>
-          <p className="mt-3 font-sans text-xs md:text-sm tracking-[0.3em] uppercase text-taupe">
+          <p className="mt-3 font-sans text-xs md:text-sm tracking-[0.3em] uppercase text-charcoal/80">
             Questions fréquentes
           </p>
         </div>

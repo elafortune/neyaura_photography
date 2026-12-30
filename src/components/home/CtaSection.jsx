@@ -17,11 +17,11 @@ export default function CtaSection() {
       <div ref={ref} className="reveal relative z-10 text-center px-6 max-w-2xl mx-auto">
         {/* Ornement */}
         <div className="flex items-center justify-center gap-4 mb-8">
-          <span className="w-12 h-px bg-cream/20" />
-          <span className="font-sans text-xs tracking-[0.25em] uppercase text-cream/80">
+          <span className="w-8 sm:w-12 h-px bg-cream/20" />
+          <span className="font-sans text-xs tracking-[0.12em] sm:tracking-[0.25em] whitespace-nowrap uppercase text-cream/80">
             Parlons de votre projet
           </span>
-          <span className="w-12 h-px bg-cream/20" />
+          <span className="w-8 sm:w-12 h-px bg-cream/20" />
         </div>
 
         <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-light tracking-[0.1em] text-cream leading-snug">

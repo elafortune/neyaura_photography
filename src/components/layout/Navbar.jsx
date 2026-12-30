@@ -30,7 +30,7 @@ export default function Navbar() {
     }`;
 
   const mobileLinkClass = (path) =>
-    `font-sans text-sm tracking-[0.2em] uppercase transition-colors border-b pb-0.5 ${
+    `inline-flex items-center min-h-[44px] font-sans text-sm tracking-[0.2em] uppercase transition-colors border-b ${
       pathname === path
         ? 'border-blush text-blush'
         : 'border-transparent text-espresso hover:text-blush'
@@ -97,7 +97,7 @@ export default function Navbar() {
         {/* Mobile toggle */}
         <button
           onClick={() => setOpen(!open)}
-          className="md:hidden text-charcoal"
+          className="md:hidden flex items-center justify-center w-11 h-11 -mr-2.5 text-charcoal"
           aria-label="Menu"
         >
           {open ? <X size={24} /> : <Menu size={24} />}
@@ -107,14 +107,14 @@ export default function Navbar() {
       {/* Mobile menu */}
       {open && (
         <div className="md:hidden bg-cream border-t border-sand animate-fade-in-down">
-          <div className="flex flex-col items-center gap-6 py-8">
+          <div className="flex flex-col items-center gap-2 py-6">
             <Link to="/" className={mobileLinkClass('/')}>
               Accueil
             </Link>
             <a
               href="/#about"
               onClick={() => setOpen(false)}
-              className="font-sans text-sm tracking-[0.2em] uppercase border-b border-transparent pb-0.5 text-espresso hover:text-blush transition-colors"
+              className="inline-flex items-center min-h-[44px] font-sans text-sm tracking-[0.2em] uppercase border-b border-transparent text-espresso hover:text-blush transition-colors"
             >
               À propos
             </a>
@@ -125,7 +125,7 @@ export default function Navbar() {
               FAQ
             </Link>
 
-            <div className="flex items-center gap-6 pt-2">
+            <div className="flex items-center gap-1 pt-2 [&>a]:p-3">
               <a
                 href={socialLinks.instagram}
                 target="_blank"
