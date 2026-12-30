@@ -1,6 +1,6 @@
 export default function SectionHeading({ title, subtitle, light = false }) {
   return (
-    <div className="text-center mb-12 md:mb-16">
+    <div className="mb-10 md:mb-12">
       <h2
         className={`font-serif text-3xl md:text-4xl lg:text-5xl font-light tracking-wide ${
           light ? 'text-cream' : 'text-charcoal'
@@ -17,11 +17,6 @@ export default function SectionHeading({ title, subtitle, light = false }) {
           {subtitle}
         </p>
       )}
-      <div
-        className={`mt-4 mx-auto w-12 h-px ${
-          light ? 'bg-warm-gray/50' : 'bg-sand'
-        }`}
-      />
     </div>
   );
 }

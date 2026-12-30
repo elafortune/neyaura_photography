@@ -95,10 +95,11 @@ export default function HomeFAQ() {
 
   return (
     <section id="faq" className="bg-ivory py-20 md:py-28">
-      <div className="max-w-3xl mx-auto px-6">
+      <div className="max-w-7xl mx-auto px-6 lg:grid lg:grid-cols-[1fr_2fr] lg:gap-16">
         <SectionHeading title="FAQ" subtitle="Questions fréquentes" />
 
-        <div className="mt-12 space-y-14">
+        <div>
+        <div className="space-y-14">
           {faqGroups.map((group, gi) => (
             <div key={group.title} ref={groupRefs[gi]} className="reveal">
               <h3 className="font-serif text-lg md:text-xl font-light tracking-[0.15em] text-charcoal mb-4 pb-3 border-b border-blush/30">
@@ -111,7 +112,7 @@ export default function HomeFAQ() {
           ))}
         </div>
 
-        <div ref={refCTA} className="reveal text-center mt-16">
+        <div ref={refCTA} className="reveal mt-12">
           <p className="font-serif text-xl italic text-charcoal mb-6">
             Vous avez d&apos;autres questions ?
           </p>
@@ -121,6 +122,7 @@ export default function HomeFAQ() {
           >
             Voir toutes les questions
           </Link>
+        </div>
         </div>
       </div>
     </section>

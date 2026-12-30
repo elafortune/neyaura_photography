@@ -47,7 +47,7 @@ export default function PortfolioPreview() {
           ))}
         </div>
 
-        <div className="text-center mt-12">
+        <div className="mt-10">
           <Button to="/portfolio" variant="outline">
             Voir tout le portfolio
           </Button>
