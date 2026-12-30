@@ -34,7 +34,7 @@ export default function PortfolioPreview() {
               />
 
               {/* Permanent gradient + title */}
-              <div className="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/15 to-transparent transition-opacity duration-500 group-hover:opacity-70" />
+              <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-espresso/85 to-transparent transition-opacity duration-500 group-hover:opacity-70" />
               <div className="absolute inset-0 flex flex-col justify-end px-6 py-6">
                 <span className="block font-serif text-2xl md:text-3xl tracking-[0.2em] text-cream">
                   {cat.label}

@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom';
 
 const base =
-  'inline-block font-sans text-xs md:text-sm tracking-[0.2em] uppercase transition-all duration-300 px-8 py-3';
+  'inline-flex items-center justify-center min-h-[48px] px-7 py-3 font-sans text-sm font-medium tracking-wide transition-colors duration-300';
 
 const variants = {
-  primary: `${base} bg-blush text-white hover:bg-blush-dark`,
-  outline: `${base} border border-charcoal/30 text-charcoal hover:bg-charcoal hover:text-cream`,
+  primary: `${base} bg-blush text-espresso hover:bg-blush-dark`,
+  outline: `${base} border border-espresso/50 text-espresso hover:bg-espresso hover:text-cream`,
 };
 
 export default function Button({ children, variant = 'primary', to, href, ...props }) {
