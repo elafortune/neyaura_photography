@@ -10,7 +10,7 @@ export default function Navbar() {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 50);
+    const onScroll = () => setScrolled(window.scrollY > 0);
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
@@ -19,7 +19,8 @@ export default function Navbar() {
     setOpen(false);
   }, [pathname]);
 
-  const navBg = scrolled || open ? 'bg-cream/95 backdrop-blur-md shadow-sm' : 'bg-transparent';
+  // Fond toujours opaque : la photo d'accueil ne doit jamais passer derrière le menu
+  const navShadow = scrolled || open ? 'shadow-sm' : '';
 
   const linkClass = (path) =>
     `font-sans text-xs tracking-[0.2em] uppercase transition-colors border-b pb-0.5 ${
@@ -36,7 +37,7 @@ export default function Navbar() {
     }`;
 
   return (
-    <nav className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${navBg}`}>
+    <nav className={`fixed top-0 inset-x-0 z-50 bg-cream transition-shadow duration-300 ${navShadow}`}>
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between h-16 md:h-20">
         {/* Logo */}
         <Link
@@ -105,7 +106,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {open && (
-        <div className="md:hidden bg-cream/95 backdrop-blur-md border-t border-sand animate-fade-in-down">
+        <div className="md:hidden bg-cream border-t border-sand animate-fade-in-down">
           <div className="flex flex-col items-center gap-6 py-8">
             <Link to="/" className={mobileLinkClass('/')}>
               Accueil
